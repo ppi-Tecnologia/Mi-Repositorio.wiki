@@ -1,3 +1,16 @@
+# Resumen
+
+Ante el problema de la desinformación y la escasez de aplicaciones de fácil acceso a información confiable sobre el cuidado de las plantas de interior más comunes, AgricoWeb propone un sistema de respuesta conciso, práctico y dinámico basado en los cuestionamientos más comunes sobre el cuidado de las plantas de interior. Para ello, se utilizaron tecnologías web como HTML5, CSS (y marcos de trabajo relacionados) y Flask. Además, se emplearon bases de datos relacionales desarrolladas en SQL.
+El proyecto se desarrolló siguiendo el ciclo de vida del software, comenzando con la identificación de necesidades y requisitos, la modelación de diferentes prototipos, y culminando con la implementación y validación del sistema. El sistema está diseñado para responder dinámicamente a preguntas predefinidas.
+
+Agricweb es una página web de interés principalmente para aquellos que recién inician en el cuidado de las plantas de interior y que no han tenido contacto previo con ninguna especie de planta.
+
+# Abstract
+Faced with the problem of misinformation and the lack of easily accessible applications providing reliable information on the care of common indoor plants, AgricoWeb proposes a concise, practical, and dynamic response system based on the most common questions regarding indoor plant care. To achieve this, web technologies such as HTML5, CSS (and related frameworks) and Flask were used. Additionally, relational databases developed in SQL were employed.
+The project was developed following the software lifecycle, starting with the identification of needs and requirements, modeling different prototypes, and culminating in the implementation and validation of the system. The system is designed to dynamically respond to predefined questions.
+
+AgricoWeb is a website primarily of interest to those who are new to indoor plant care and have had no previous contact with any plant species.
+
 # Indice
 1. [Cuadrante 1](#cuadrante-1)
     - [Problema, Necesidad o Interés](#problema-necesidad-o-interés)
