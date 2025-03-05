@@ -1,5 +1,3 @@
-# AGRICOWEB
-
 # Indice
 1. [Cuadrante 1](#cuadrante-1)
     - [Problema, Necesidad o Interes](#problema-necesidad-o-interés)
