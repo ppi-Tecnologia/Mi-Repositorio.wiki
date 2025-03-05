@@ -5,6 +5,7 @@
     - [Objetivo General](#Objetivo-General)
     - [Pregunta de Investigación](#pregunta-de-investigación)
 2. [Cuadrante 2](#cuadrante-2)
+    - 
 3. [Cuadrante 3](#cuadrante-3)
 4. [Cuadrante 4](#cuadrante-4)
 
