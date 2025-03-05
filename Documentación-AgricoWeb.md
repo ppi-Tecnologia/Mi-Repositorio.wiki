@@ -1,11 +1,12 @@
 # Indice
 1. [Cuadrante 1](#cuadrante-1)
-    - [Problema, Necesidad o Interes](#problema-necesidad-o-interés)
+    - [Problema, Necesidad o Interés](#problema-necesidad-o-interés)
     - [Alcance](#alcance)
     - [Objetivo General](#Objetivo-General)
     - [Pregunta de Investigación](#pregunta-de-investigación)
 2. [Cuadrante 2](#cuadrante-2)
-    - 
+    - [Objetivos Específicos](#objetivos-específicos)
+    - [Marco Teórico](#marco-teórico)
 3. [Cuadrante 3](#cuadrante-3)
 4. [Cuadrante 4](#cuadrante-4)
 
@@ -22,3 +23,14 @@ Desarrollar una página web con python que informe de manera dinámica  a los us
 
 ## Pregunta de Investigación
 ¿Cómo podemos Desarrollar una página web que informe de manera dinámica  a los usuarios sobre el cuidado de sus plantas de interior/domésticas utilizando tecnologías web como html, estilos css y python por medio de su framework Flask con integración a bases de datos SQL?
+
+# Cuadrante 2
+
+## Objetivos Específicos
+- Definir los requerimientos necesarios para establecer la idea óptima y centrada del aplicativo web
+- Diseñar un prototipo, construir diagramas y demás arquitecturas basadas en los requerimientos ya identificados y establecidos con el fin de aterrizar las necesidades que debe suplir el aplicativo web. 
+- Desarrollar el aplicativo de acuerdo con los diseños planteados traduciendo los requisitos identificados anteriormente para que el proyecto sea funcional. Incluyendo las tecnologías planteadas (Html, Css, SQL y Flask)
+- Corregir errores o defectos de la aplicación web en base de su funcionamiento teniendo en cuenta diversas pruebas que involucren parte técnica y otra parte con el usuario mediante las validaciones correspondientes.
+- Implementación del aplicativo web.
+- Garantizar una constante retroalimentación para que el proyecto continúe siendo funcional mediante mantenimientos.
+
