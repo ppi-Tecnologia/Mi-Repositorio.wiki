@@ -34,3 +34,27 @@ Desarrollar una página web con python que informe de manera dinámica  a los us
 - Implementación del aplicativo web.
 - Garantizar una constante retroalimentación para que el proyecto continúe siendo funcional mediante mantenimientos.
 
+## Marco Teórico
+En los últimos años, se ha observado un auge notable en el cuidado y adquisición de plantas domésticas. Agritotal (2021) informa de un aumento del 35% en las ventas, que va más allá de una mera tendencia estética. Este incremento refleja un cambio de mentalidad hacia la conexión con la naturaleza en los entornos urbanos. Las plantas no solo aportan atractivo visual, sino que también purifican el aire, alivian el estrés y promueven el bienestar y la productividad en hogares y espacios de trabajo.
+
+Aunque la jardinería casera ha ganado popularidad, muchos jardineros principiantes luchan por cuidar sus plantas adecuadamente. La falta de conocimientos específicos y la excesiva información en Internet pueden dificultarles mantener sus plantas sanas y felices. Esto puede llevar a la frustración y al abandono de la afición a la jardinería. Por lo tanto, existe una necesidad urgente de una plataforma en línea que proporcione a los principiantes orientación personalizada y de fácil acceso confiable y para ayudar a los aficionados a la jardinería en el cuidado de sus plantas de interior.
+
+Investigaciones anteriores destacan la necesidad de información confiable y fácilmente accesible para el cuidado exitoso de las plantas. Sin embargo, los estudios indican que la falta de información sobre los requisitos específicos de las plantas lleva a errores en su cuidado, desalentando a los jardineros domésticos Además, la escasez de recursos en línea que aborden las consultas e inquietudes frecuentes de los jardineros novatos agrava aún más este problema.
+
+- **Agricoweb** fue construido utilizando tecnologías web como HTML, CSS, JavaScript y el framework Django de Python. Estas tecnologías permiten la creación de una plataforma interactiva y dinámica, haciendo que la navegación y la búsqueda de información sean fáciles para los usuarios.
+
+- **HTML:** Es el lenguaje que se ha estandarizado para el diseño y creación de páginas o sitios web. Consiste en una Serie de etiquetas y elemento
+
+- **CSS:** Lenguaje de diseño utilizado para gestionar los estilos visuales de las páginas web estructuradas en HTML.
+
+- **Flask (python):** Es un framework o marco de desarrollo orientado a las páginas, sitios o aplicativos web para proporcionar una estructura y stacks de herramientas que facilitan el desarrollo lógico de la parte del Servidor (esto no lo ve el usuario) como lo son conexiones a bases de datos algoritmos y cálculos.
+
+- Incorporar una **base de datos SQL** en Agricoweb es esencial para almacenar preguntas, respuestas y perfiles de usuarios. Esta integración permite una gestión eficiente de los datos, asegurando que los usuarios puedan encontrar fácilmente la asistencia que necesitan.
+
+- Para crear una **experiencia en línea exitosa**, es crucial conocer las motivaciones y necesidades de los usuarios. En el caso de Agricoweb, nuestro objetivo es inspirar a los usuarios ofreciendo información útil y comprensible sobre el cuidado de las plantas. Al hacerlo, esperamos aumentar su placer y dedicación a la jardinería en casa.
+
+- La **precisión y relevancia de la información** proporcionada en Agricoweb son críticas para su efectividad. Por lo tanto, es importante contar con conocimientos sólidos sobre agricultura y el cuidado de plantas para garantizar que la información proporcionada sea precisa y útil para los usuarios.
+
+En conclusión AgricoWeb se apoya en un marco sólido que combina la teoría y práctica para crear una plataforma útil y eficaz para entusiastas del cuidado de las plantas de interior. Al ofrecer información relevante y fácil de entender, AgricoWeb puede impulsar el interés y a participación de la jardinería doméstica, mejorando tanto la salud de las plantas como el bienestar de los usuarios
+
+
