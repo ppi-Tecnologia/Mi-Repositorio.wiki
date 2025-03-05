@@ -1,3 +1,15 @@
+# Indice
+1. [Resumen](#resumen)
+2. [Abstract](#abstract)
+3. [Cuadrante 1](#cuadrante-1)
+    - [Problema, Necesidad o Interés](#problema-necesidad-o-interés)
+    - [Alcance](#alcance)
+    - [Objetivo General](#Objetivo-General)
+    - [Pregunta de Investigación](#pregunta-de-investigación)
+4. [Cuadrante 2](#cuadrante-2)
+    - [Objetivos Específicos](#objetivos-específicos)
+    - [Marco Teórico](#marco-teórico)
+
 # Resumen
 
 Ante el problema de la desinformación y la escasez de aplicaciones de fácil acceso a información confiable sobre el cuidado de las plantas de interior más comunes, AgricoWeb propone un sistema de respuesta conciso, práctico y dinámico basado en los cuestionamientos más comunes sobre el cuidado de las plantas de interior. Para ello, se utilizaron tecnologías web como HTML5, CSS (y marcos de trabajo relacionados) y Flask. Además, se emplearon bases de datos relacionales desarrolladas en SQL.
@@ -11,17 +23,6 @@ The project was developed following the software lifecycle, starting with the id
 
 AgricoWeb is a website primarily of interest to those who are new to indoor plant care and have had no previous contact with any plant species.
 
-# Indice
-1. [Cuadrante 1](#cuadrante-1)
-    - [Problema, Necesidad o Interés](#problema-necesidad-o-interés)
-    - [Alcance](#alcance)
-    - [Objetivo General](#Objetivo-General)
-    - [Pregunta de Investigación](#pregunta-de-investigación)
-2. [Cuadrante 2](#cuadrante-2)
-    - [Objetivos Específicos](#objetivos-específicos)
-    - [Marco Teórico](#marco-teórico)
-3. [Cuadrante 3](#cuadrante-3)
-4. [Cuadrante 4](#cuadrante-4)
 
 # Cuadrante 1
 
